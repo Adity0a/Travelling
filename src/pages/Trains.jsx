@@ -61,7 +61,7 @@ const Trains = () => {
             </div>
           ) : trains.length > 0 ? (
             trains.map((train, index) => (
-              <div key={index} className="bg-white dark:bg-slate-900 p-6 md:p-10 rounded-[32px] border border-gray-100 dark:border-slate-800 flex flex-col lg:flex-row items-center justify-between gap-10 shadow-sm hover:shadow-2xl transition-all duration-500 group">
+              <div key={index} className="bg-white dark:bg-slate-900 p-6 md:p-10, rounded-[32px], border border-gray-100 dark:border-slate-800 flex flex-col lg:flex-row items-center justify-between gap-10 shadow-sm hover:shadow-2xl transition-all duration-500 group">
                 <div className="flex items-center gap-6 w-full lg:w-auto">
                   <div className="w-20 h-20 bg-amber-50/50 dark:bg-amber-900/10 rounded-3xl flex items-center justify-center shadow-inner group-hover:bg-amber-500/5 transition-colors">
                     <span className="text-3xl text-amber-600 dark:text-amber-500">🚆</span>
@@ -80,9 +80,9 @@ const Trains = () => {
 
                    <div className="flex flex-col items-center gap-2 flex-1 px-4">
                       <div className="flex items-center w-full gap-2 opacity-20">
-                         <div className="h-[2px] bg-gray-400 flex-1 rounded-full" />
+                         <div className="h-[2px], bg-gray-400 flex-1 rounded-full" />
                          <span className="text-xl">🚆</span>
-                         <div className="h-[2px] bg-gray-400 flex-1 rounded-full" />
+                         <div className="h-[2px], bg-gray-400 flex-1 rounded-full" />
                       </div>
                       <span className="text-[10px] font-black uppercase tracking-widest text-amber-600 bg-amber-50 dark:bg-amber-900/20 px-3 py-1 rounded-full">
                         {train.duration} Direct
@@ -101,7 +101,7 @@ const Trains = () => {
                     <p className="text-3xl font-black text-gray-900 dark:text-white">₹{train.price}</p>
                   </div>
                   <button
-                    onClick={() => navigate(`/payment?type=Train&price=${train.price}`)}
+                    onClick={() => navigate(`/payment?type=Train&price=${train.price}&details=${train.company} (${train.number}) from ${from} to ${to}`)}
                     className="flex-1 lg:flex-none px-10 py-4 bg-amber-500 text-white font-black rounded-2xl shadow-xl shadow-amber-500/20 hover:bg-amber-600 hover:-translate-y-1 active:scale-95 transition-all cursor-pointer"
                   >
                     Book Seat

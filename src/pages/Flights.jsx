@@ -102,7 +102,7 @@ const Flights = () => {
                     <p className="text-3xl font-black text-gray-900 dark:text-white">₹{flight.price || "299"}</p>
                   </div>
                   <button
-                    onClick={() => navigate(`/payment?type=Flight&price=${flight.price || 299}`)}
+                    onClick={() => navigate(`/payment?type=Flight&price=${flight.price || 299}&details=${flight.airline} (${flight.number}) from ${from} to ${to}`)}
                     className="flex-1 lg:flex-none px-10 py-4 bg-primary text-white font-black rounded-2xl shadow-xl shadow-primary/20 hover:bg-blue-600 hover:-translate-y-1 active:scale-95 transition-all cursor-pointer"
                   >
                     Select

@@ -180,7 +180,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`fixed inset-0 z-[60] bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl flex flex-col md:hidden items-center justify-center gap-8 font-medium text-gray-800 dark:text-gray-200 transition-all duration-500 origin-top ${
+        className={`fixed inset-0, z-[60], bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl flex flex-col md:hidden items-center justify-center gap-8 font-medium text-gray-800 dark:text-gray-200 transition-all duration-500 origin-top ${
           isMenuOpen ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-full pointer-events-none"
         }`}
       >
